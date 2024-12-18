@@ -1,0 +1,1 @@
+J'ai essayé de faire le script moi-même et de le faire corriger par l'IA de temps en temps. Bien sûr, ce que Chatgpt a fait a dû être corrigé car il y avait des erreurs et des manques d'exceptions.
